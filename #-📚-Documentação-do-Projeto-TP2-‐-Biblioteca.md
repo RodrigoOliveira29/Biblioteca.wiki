@@ -20,7 +20,7 @@ O projeto encontra-se modularizado por domínio funcional, centralizado pelo pon
 
 ## 👥 Equipa de Desenvolvimento e Módulos
 
-| Elemento | GitHub | Módulo(s) Principal(is) |
+| Elemento | GitHub | Módulos Principais |
 | :--- | :--- | :--- |
 | **Bernardo Gonçalves** | `@BernardoGoncalves26` | Catálogo e Prazos (`catalogo.py`, `prazos.py`) |
 | **Rodrigo Oliveira** | `@RodrigoOliveira29` | Utilizadores e Favoritos (`utilizadores.py`, `favoritos.py`) |
