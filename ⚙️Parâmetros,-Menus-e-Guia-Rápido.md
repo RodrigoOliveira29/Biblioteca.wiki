@@ -32,12 +32,7 @@ Arranque (main.py)
 
 ---
 
-## 🛠️ Guia Rápido (Git e Execução)
-
-### Correr o projeto localmente
-```bash
-python main.py
-```
+## 🛠️ Guia Rápido (Git)
 
 ### Fluxo básico numa branch de trabalho
 ```bash
