@@ -39,3 +39,20 @@ O projeto encontra-se modularizado por domínio funcional, centralizado pelo pon
 ## 📌 Links Úteis
 * [Repositório GitHub](https://github.com/RodrigoOliveira29/Biblioteca)
 * [Ver Código Fonte no Ramo Main](https://github.com/RodrigoOliveira29/Biblioteca/tree/main)
+
+---
+
+## 💾 Gestão de Dados e Estruturas em Memória (Adicional Técnico)
+
+Como a aplicação corre inteiramente em consola sem recurso a bases de dados externas, todo o estado do sistema é gerido de forma dinâmica em tempo de execução através de estruturas de dados nativas do Python:
+- **Listas e Dicionários (`list[dict]`):** Utilizados para armazenar o catálogo de livros, contas de utilizadores registados, histórico de requisições ativas e listas de favoritos individuais.
+- **Validação de Tipos (*Type Hints*):** O código faz uso extensivo de anotações de tipos e uniões (`list[dict] | None`, `date | None`) para garantir maior segurança, legibilidade e compatibilidade com versões modernas do Python (3.10+).
+
+---
+
+## 🌿 Metodologia de Trabalho e Fluxo Git
+
+O desenvolvimento deste trabalho prático seguiu uma metodologia estruturada em equipa, garantindo a separação de responsabilidades através de *feature branches*:
+1. **Ramo Principal (`main`):** Contém sempre o código estável, testado e integrado de todos os módulos.
+2. **Ramos de Funcionalidade (`feature/*`):** Cada membro desenvolveu as suas respetivas tarefas de forma isolada (ex: `feature/utilizadores`, `feature/catalogo-consultas`, `feature/requisicoes`, `feature/prazos-devolucao`, `feature/favoritos`, `feature/funcionalidades-adicionais`).
+3. **Integração:** A fusão de código foi efetuada através de *Pull Requests* e resolução colaborativa de conflitos no terminal e no VS Code.
