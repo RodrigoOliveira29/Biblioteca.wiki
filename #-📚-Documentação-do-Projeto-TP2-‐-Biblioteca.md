@@ -1,4 +1,4 @@
-Bem-vindo à Wiki oficial do projeto **Biblioteca**, desenvolvida em **Python** no âmbito do **Trabalho Prático 2 (TP2)**. 
+Bem-vindo à Wiki oficial do projeto **Biblioteca**, desenvolvida em **Python** no âmbito do **Trabalho Prático 2 (TP2)** . 
 
 Esta aplicação de consola foi concebida para gerir utilizadores, consultar catálogos literários, efetuar requisições, acompanhar prazos, gerir favoritos e consultar informações gerais da biblioteca.
 
